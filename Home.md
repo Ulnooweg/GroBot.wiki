@@ -48,8 +48,3 @@ This collection of works is licensed under multiple license with the following s
     + Docs
 
 Please consult the [License file](/LICENSE.md) for more information.
-
-## Contact
-Ulnooweg Education Centre<br/>
-[Website](https://ulnoowegeducation.ca/)<br/>
-[Ulnooweg Education Centre - Engineering Department](mailto:engineering@ulnooweg.ca)
