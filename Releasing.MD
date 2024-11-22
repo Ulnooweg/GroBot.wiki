@@ -3,13 +3,9 @@ This file list steps to make a proper release specific to this project.
 
 1. Make sure the [changelog file](/Docs/CHANGELOG.MD) is updated with the version about to be released and thet the [setup file](/Docs/Setup.md) is updated with appropriate instructions for release version.
 2. Make sure all the versions in the code has been properly updated:
-   - All `#Version: x.y` in code
-   - All `#Version: x.y` in ulnoowegdat database csv file, including associated `version,1.1`
-   - All `#Firmware Version: x.y` and associated `fw_version,1.0` in ulnoowegdat database csv file
-   - If needed, ensure proper fw update script if it is being included. The script should:
-     * The script should be named `updatefwvx.y.py`
-     * The script `fw_update_version = x.y` in the code should be the proper version the script is updating to
-     * The script code: and description: header should be updated
+   - Make sure any files in userdata are not touched or pushed to update!
+   - All `#Version: x.y` in codefiles
+   - All `#Version: x.y` in software version (softver in /code) csv file, including associated `version,x.y`
 3. Following proper procedures as outlined in the [contributing document](/Docs/CONTRIBUTING.md), merge all code for that release into main.
 4. Copy the folder `code` and `systemd_bootfile` under the `Software` folder into another folder called `Release`. Zip the folder `Release` into a zip file called `Release.zip`.
 5. Delete the file `grobot_cfg.ini` from the `code` folder and rename the folder `Release` to `Release-keepsettings`. Zip the folder `Release-keepsettings` into a zip file called `Release-keepsettings.zip`.
