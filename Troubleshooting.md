@@ -1,6 +1,6 @@
 # Troubleshooting
 > [!IMPORTANT]
-> This instruction is for any GroBot running software 1.1 or higher. For any GroBot running version 1.0.4 or lower please refer to [Troubleshooting (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4.md)
+> This instruction is for any GroBot running software 1.1 or higher. For any GroBot running version 1.0.4 or lower please refer to [Troubleshooting (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4)
 
 ## Table of Contents
 [Accessing the system log](#accessing-the-system-log)
