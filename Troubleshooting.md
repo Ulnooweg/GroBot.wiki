@@ -1,4 +1,6 @@
 # Troubleshooting
+> [!IMPORTANT]
+> This instruction is for any GroBot running software 1.1 or higher. For any GroBot running version 1.0.4 or lower please refer to [Troubleshooting (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4.md)
 
 ## Table of Contents
 [Accessing the system log](#accessing-the-system-log)
@@ -10,11 +12,13 @@
 [Bug report](#bug-report-support)
 
 ## Accessing the system log
-To access the system logs for the GroBot, please first access the terminal either via SSH or otherwise (see [Accessing Terminal (non-SSH)](FAQ.md#accessing-terminal-non-ssh) and [Terminal/SSH Login Password](FAQ.md#terminalssh-login-password)). Then enter the command:
-> journalctl -u grobot.service -n 1000 --no-pager
-* Scroll using the scroll wheel.
-* Press Ctrl+C to exit the log.
-
+To access the system logs for the GroBot, please:
+1. Export the log file either by:
+   - Using the LCD screen, navigate to `System Info` --> `Log Export`. Upon pressing `Log Export`, the system should display `Log exported successfully!!`.
+   - If the LCD screen is inaccessible, restart the GroBot by turning it off and on again using the primary power switch. Wait until the LCD screen turns on again. Upon booting, the logfile should be automatically exported.
+2. Shut the GroBot down.
+3. Unplug the USB drive from the GroBot Raspberry Pi.
+4. Plug the USB drive into a computer. The logfile is located in `\userdata\logfile.log` with the newest entry being on top.
 ## USB Drive corruption
 If the USB drive is become corrupted, please:
 1. Reformat it into FAT32. On Windows, this can be done via the Raspberry Pi imager then choosing `ERASE` under Operating Systems option.
