@@ -12,7 +12,10 @@
 [Bug report](#bug-report-support)
 
 ## Accessing the system log
-To access the system logs for the GroBot, please first access the terminal either via SSH or otherwise (see [Accessing Terminal (non-SSH)](FAQ.md#accessing-terminal-non-ssh) and [Terminal/SSH Login Password](FAQ.md#terminalssh-login-password)). Then enter the command:
+> [!IMPORTANT]
+> Previously it is possible to access GroBot underlying OS terminal interface via wifi using SSH. As of V1.1, this is no longer possible and instructions has been deprecated.
+
+To access the system logs for the GroBot, please first access the terminal either via SSH or otherwise (see [Accessing Terminal](https://github.com/Ulnooweg/GroBot/wiki/FAQ#accessing-terminal) and [Terminal Login Password](https://github.com/Ulnooweg/GroBot/wiki/FAQ#terminal-login-password)). Then enter the command:
 > journalctl -u grobot.service -n 1000 --no-pager
 * Scroll using the scroll wheel.
 * Press Ctrl+C to exit the log.
@@ -24,10 +27,10 @@ If the USB drive is become corrupted, please:
    * pictures
    * data
    * code
-3. Follow the steps to reinstall the GroBot software with factory settings in [setup](Setup.md#installingupdating---reset-grobot-to-factory-settings)
+3. Follow the steps to reinstall the GroBot software with factory settings in [setup](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4#installingupdating---reset-grobot-to-factory-settings)
 
 ## Growth Enclosure Not Working
-For specific troubleshooting steps, refer to [USING YOUR GROBOT](/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
+For specific troubleshooting steps, refer to [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/blob/main/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
 
 ## Bug Report-Support
 If you still encountered an unresolved problem after following the troubleshooting instructions for the GroBot, please either:

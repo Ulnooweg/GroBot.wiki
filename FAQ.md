@@ -3,9 +3,9 @@
 ## Table of Contents
 [Usage Instructions](#usage-instructions)
 
-[Terminal/SSH Login Password](#terminalssh-login-password)
+[Terminal Login Password](#terminal-login-password)
 
-[Accessing Terminal (non-SSH)](#accessing-terminal-non-ssh)
+[Accessing Terminal](#accessing-terminal)
 
 ## Usage Instructions
 Please refer to [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/tree/main/User_Manual/USING%20YOUR%20GROBOT.pdf) for instructions on using the GroBot.

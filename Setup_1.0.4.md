@@ -4,7 +4,7 @@
 This file contains instructions for setting up/building the GroBot hardware and software.
 
 ## Hardware
-Please refer to [SETTING UP YOUR GROBOT](/User_Manual/SETTING%20UP%20YOUR%20GROBOT.pdf) for more details on hardware setup and building instructions.
+Please refer to [SETTING UP YOUR GROBOT](https://github.com/Ulnooweg/GroBot/tree/main/User_Manual/SETTING%20UP%20YOUR%20GROBOT.pdf) for more details on hardware setup and building instructions.
 
 ## Software
 > [!NOTE]
@@ -35,7 +35,7 @@ This instruction set will install/update the GroBot software while keeping user 
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
 1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LCD light should turn on.
-If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
+If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4).
 
 ### Installing/Updating - reset GroBot to factory settings
 This instruction set will install/update the GroBot software and reset its setting to factory defaults.
@@ -58,4 +58,4 @@ This instruction set will install/update the GroBot software and reset its setti
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
 1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between 9.30 and 18.30, the LCD light should turn on.
-If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
+If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4).

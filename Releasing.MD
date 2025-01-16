@@ -1,25 +1,28 @@
 # Releasing instructions
 This file list steps to make a proper release specific to this project.
 
-1. Make sure the [changelog file](/Docs/CHANGELOG.MD) is updated with the version about to be released and thet the [setup file](/Docs/Setup.md) is updated with appropriate instructions for release version.
+1. Make sure the [changelog file](https://github.com/Ulnooweg/GroBot/tree/main/Docs/CHANGELOG.MD) is updated with the version about to be released and that the [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) is updated with appropriate instructions for release version. This include any firmware updates made.
 2. Make sure all the versions in the code has been properly updated:
-   - Make sure any files in userdata are not touched or pushed to update!
+   - Make sure any files in userdata are not touched or pushed to update, including fw_version in ulnoowegdat.
    - All `#Version: x.y` in codefiles
-   - All `#Version: x.y` in software version (softver in /code) csv file, including associated `version,x.y`
-3. Following proper procedures as outlined in the [contributing document](/Docs/CONTRIBUTING.md), merge all code for that release into main.
-4. Copy the folder `code` and `systemd_bootfile` under the `Software` folder into another folder called `Release`. Zip the folder `Release` into a zip file called `Release.zip`.
-5. Delete the file `grobot_cfg.ini` from the `code` folder and rename the folder `Release` to `Release-keepsettings`. Zip the folder `Release-keepsettings` into a zip file called `Release-keepsettings.zip`.
-6. Using the appropriate tool, get the file hash in SHA-512 format for both `Release-keepsettings.zip` and `Release.zip` file.
+   - All `#Version: x.y` in software version csv file (softver in code folder) , including associated `version,x.y`
+3. Following proper procedures as outlined in the [contributing document](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CONTRIBUTING.md), merge all code for that release into main.
+4. Zip the folder `code` under the `Software` folder into a zip file called `Release.zip`.
+5. Using the appropriate tool, get the file hash in SHA-512 format for `Release.zip` file.
    - For Windows, use powershell with the command:
      > Get-FileHash "\<PATH\>" -Algorithm SHA512 | Format-List
-7. Create a release:
-   * Titled `Release vx.y.z` as appropriate
-   * Body contains `GroBot software update version x.y.z` as first line in the body.
-   * List all changes under `Changes:` using information from the [changelog file](/Docs/CHANGELOG.MD).
+   - If the hashes cut off, expand the terminal to full screen.
+6. Create a release:
+   * Titled `Release (Software vx.y, Firmware vm.n)` as appropriate.
+     - Note that software and firmware version may differ.
+     - Firmware version is the latest that is updated to by the file updatefw.py
+   * Body contains `GroBot software update version x.y, Firmware version m.n` as first line in the body.
+   * Use \[!Important\] tag as appropriate. If used it should be followed by a **Bolded** header and content in separate line.
+   * List all changes under `Changes:` using information from the [changelog file](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CHANGELOG.MD).
+   * List all firmware changes under `Firmware Changes:` using information from the [changelog file](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CHANGELOG.MD) if needed.
    * In the `Note:` section, it should contain:
-     - `Please consult [setup file](https://github.com/TNarakol-UEC/GroBot/blob/vx.y.z/Docs/Setup.md) for instructions on software installations.` where vx.y.z is the release version.
+     - `Please consult [setup file](proper links to setup wiki) for instructions on software installations.`
      - `The software file "Release.zip" can be verified by the SHA-512 checksum: ...CHECKSUM...`
-     - `The software file "Release-keepsettings.zip" can be verified by the SHA-512 checksum: ...CHECKSUM...`
-8. Add the 2 zip files `Release.zip` and `Release-keepsettings.zip` as a binary to the release.
+8. Add the zip file `Release.zip` as a binary to the release.
 9. Set target to main and the tag to be `vx.y.z` where vx.y.z represent the release version.
 10. Now release.

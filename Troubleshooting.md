@@ -14,11 +14,12 @@
 ## Accessing the system log
 To access the system logs for the GroBot, please:
 1. Export the log file either by:
-   - Using the LCD screen, navigate to `System Info` --> `Log Export`. Upon pressing `Log Export`, the system should display `Log exported successfully!!`.
+   - Using the LCD screen, navigate to `System Info` → `Log Export`. Upon pressing `Log Export`, the system should display `Log exported successfully!!`.
    - If the LCD screen is inaccessible, restart the GroBot by turning it off and on again using the primary power switch. Wait until the LCD screen turns on again. Upon booting, the logfile should be automatically exported.
 2. Shut the GroBot down.
 3. Unplug the USB drive from the GroBot Raspberry Pi.
-4. Plug the USB drive into a computer. The logfile is located in `\userdata\logfile.log` with the newest entry being on top.
+4. Plug the USB drive into a computer. The logfile is located in the folder `userdata` as `logfile.log` with the newest entry being on top.
+
 ## USB Drive corruption
 If the USB drive is become corrupted, please:
 1. Reformat it into FAT32. On Windows, this can be done via the Raspberry Pi imager then choosing `ERASE` under Operating Systems option.
@@ -26,11 +27,16 @@ If the USB drive is become corrupted, please:
    * pictures
    * data
    * code
-   * userdata
-3. Follow the steps to reinstall the GroBot software with factory settings in [setup](Setup.md#installingupdating---reset-grobot-to-factory-settings)
+   * userdata (note that the data in this folder must be recreated separately than installation steps from step 3, see step 4)
+3. Follow the steps to reinstall the GroBot software in [setup](https://github.com/Ulnooweg/GroBot/wiki/Setup#installingupdating-grobot-softwarefirmware) with an additional step after step 7 under Installation below.
+4. As the userdatafolder has been destroyed, it must be restored by:
+   1. Download userdata folder from [v1.1 release](https://github.com/Ulnooweg/GroBot/releases/download/v1.1/userdata.V1.1.zip) as  `userdata.V1.1.zip`
+   2. Extract the ZIP file, you should see a `userdata` folder.
+   3. Copy all the content of the extracted `userdata` folder onto the `userdata` folder on the USB drive.
+   4. Remove the USB drive from the computer and insert into GroBot. It should functions normally albeit with default settings.
 
 ## Growth Enclosure Not Working
-For specific troubleshooting steps, refer to [USING YOUR GROBOT](/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
+For specific troubleshooting steps, refer to [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/blob/main/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
 
 ## Bug Report-Support
 If you still encountered an unresolved problem after following the troubleshooting instructions for the GroBot, please either:
