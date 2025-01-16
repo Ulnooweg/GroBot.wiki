@@ -26,6 +26,7 @@ If the USB drive is become corrupted, please:
    * pictures
    * data
    * code
+   * userdata
 3. Follow the steps to reinstall the GroBot software with factory settings in [setup](Setup.md#installingupdating---reset-grobot-to-factory-settings)
 
 ## Growth Enclosure Not Working

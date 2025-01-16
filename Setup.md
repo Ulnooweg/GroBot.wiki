@@ -1,4 +1,6 @@
 # Setup instructions
+> [!IMPORTANT]
+> This instruction is for any GroBot running software 1.1 or higher. For any GroBot running version 1.0.4 or lower please refer to [Setup (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4)
 This file contains instructions for setting up/building the GroBot hardware and software.
 
 ## Hardware
@@ -6,54 +8,79 @@ Please refer to [SETTING UP YOUR GROBOT](/User_Manual/SETTING%20UP%20YOUR%20GROB
 
 ## Software
 > [!NOTE]
-> This section currently only goes through the steps necessary to install/update the GroBot software, assuming that a properly configured Raspbeery Pi OS running inside a GroBot hardware already exist. The steps required to completely install GroBot software onto a fresh Raspberry Pi installation will be published at a later date. Please contact [Ulnooweg Education Centre - Engineering Department](mailto:engineering@ulnooweg.ca) for more details.
+> This section currently only goes through the steps necessary to install or update the GroBot software, assuming that a properly configured Raspbeery Pi OS running inside a GroBot hardware already exist. The steps required to completely install GroBot software onto a fresh Raspberry Pi installation will be published at a later date. Please contact [Ulnooweg Education Centre - Engineering Department](mailto:engineering@ulnooweg.ca) for more details.
 
 > [!CAUTION]
-> There are currently 2 separate installation methods for the GroBot software. The first one will keep all user settings while the second one will reset it to factory settings. Please choose appropriately.
+> There are currently 2 separate installation methods for the GroBot software. The first one is for upgrading from v1.0.4 or earlier to v1.1 or later, the second one is for reinstalling/upgrading software from v1.1 onwards. Please choose appropriately.
 
-### Installing/Updating - keeping user settings intact
-This instruction set will install/update the GroBot software while keeping user settings intact.
-> [!WARNING]
-> Please fully read all instructions carefully before implementing them.
+### Installing/Updating GroBot software/firmware
+This instruction set will install/update the GroBot software.
+> [!IMPORTANT]
+> These instructions only apply if you are already running GroBot software V1.1 or later. For upgrading from V1.0.4 or earlier please see [Updating from v1.0.4 to v1.1](https://github.com/Ulnooweg/GroBot/wiki/Setup#updating-from-v104-to-v11)
 
 #### Downloads
 1. Download the latest release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
-   - Download the file titled `Release-keepsettings.zip`.
-2. Extract the zip file content. You should see a directory called `Release-keepsettings` containing 2 directory `code` and `systemd_bootfile`.
+   - Download the file titled `Release.zip`.
+2. Extract the zip file content. You should see 2 directory `code` and `userdata`.
 
 #### Installation
 1. Shutdown the GroBot.
 2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
-3. Navigate to the USB drive and open the folder `code`.
-4. Inside the `code` folder, delete every existing file and folder **except grobot_cfg.ini** in the folder `code` to ensure that there is no old code files that could conflict with the new version. Keep `grobot_cfg.ini` to ensure user settings are saved.
-   - If there is no `grobot_cfg.ini` in the code folder or it is empty already, please instead use [Installing/Updating - reset GroBot to factory settings](#installingupdating---reset-grobot-to-factory-settings) instructions instead.
-5. Copy all the content of the folder `code` from the extracted GroBot Release-keepsettings zip file to the folder `code` on the USB drive.
-6. Remove the USB drive from the computer and reinsert it into the GroBot.
+3. Navigate to the USB drive, there should be 4 folder `code`, `data`, `userdata`, and `pictures`.
+4. Deleted all the content of the folder `code`. **DO NOT DELETE THE FOLDERS THEMSELVES**
+6. Copy the content of the folder `code` extracted from `Release.zip` into the folder `code` on USB drive.
+8. Remove the USB drive from the computer and reinsert it into the GroBot.
+
+#### Testing
+This section is for initial testing to ensure that GroBot functions properly after updating its software.
+1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between 9.30 and 18.30, the LCD light should turn on.
+If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
+
+#### Firmware update
+> [!IMPORTANT]
+> Firmware update is only required when instructed. Only conduct firmware update when it is mentioned in release note. Always check the current firmware version and only updates if necessary.
+1. Turn the GroBot on and waits until the LCD turns on. It should be green with the current time displayed.
+2. Navigate to `System Info`→`System Version`. The screen should display the current software version (SW Ver) and firmware version (FW Ver). Ensure that SW Ver: displays the latest version displayed in [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
+> [!WARNING]
+> Only proceed if SW Ver: is latest and FW Ver: is below the version shown in [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
+3. Navigate to `System Info` and press `Update Firmware`. Wait until the process is done.
+4. Once the firmware is updated. The screen should request that the SELECT button be pressed to restart the GroBot. Press SELECT and wait until it restarts.
+5. Once the GroBot boots up and the LCD turns on again, navigate to `System Info`→`System Version` and checks that the System Version screen shows SW Ver: that is latest and FW Ver: that is also latest according to [the release page](https://github.com/Ulnooweg/GroBot/releases/latest). If it is the firmware is successfully updated.
+
+### Updating from v1.0.4 to v1.1
+This instruction set will update the GroBot from v1.0.4 to v1.1. Please only follow these instructions if you are running GroBot software V1.0.4 or earlier and wish to upgrade to V1.1 or later.
+> [!WARNING]
+> This will reset all settings to factory defaults. Please note down the settings for your enclosure before proceeding so it can be inputted later.
+> [!IMPORTANT]
+> These instructions only apply if you are at GroBot software V1.0.4 or earlier and wish to upgrade to V1.1 or later. For installation/upgrades of GroBot software V1.1 or later please see [Installing/Updating GroBot software/firmware](https://github.com/Ulnooweg/GroBot/wiki/Setup#installingupdating-grobot-softwarefirmware)
+
+#### Downloads
+1. Download the latest release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
+   - Download the file titled `Release.zip`.
+2. Extract the zip file content. You should see 2 directory `code` and `userdata`.
+
+#### Installation
+1. Shutdown the GroBot.
+2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
+3. Navigate to the USB drive, there should be 3 folder `code`, `data`, and `pictures`.
+4. Inside the `code` folder, opens the file `grobot_cfg.ini` and notes down the current settings.
+5. Deleted all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
+6. Copy the content of the folder `code` extracted from `Release.zip` into the folder `code` on USB drive.
+7. Copy the folder `userdata` extracted from `Release.zip` into the USB drive.
+8. Remove the USB drive from the computer and reinsert it into the GroBot.
 
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
 1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LCD light should turn on.
 If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
 
-### Installing/Updating - reset GroBot to factory settings
-This instruction set will install/update the GroBot software and reset its setting to factory defaults.
+#### Firmware update from V1.0 to V1.1
+> [!IMPORTANT]
+> Firmware update is only required when instructed. Only conduct firmware update when it is mentioned in release note. Always check the current firmware version and only updates if necessary.
+1. Turn the GroBot on and waits until the LCD turns on. It should be green with the current time displayed.
+2. Navigate to `System Info`→`System Version`. The screen should display the current software version (SW Ver) and firmware version (FW Ver). Ensure these are 1.1 and 1.0 respectively.
 > [!WARNING]
-> All settings will be reverted to factory defaults. This action is irreversible
-
-#### Downloads
-1. Download the latest release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
-   - Download the file titled `Release.zip`.
-2. Extract the zip file content. You should see a directory called `Release` containing 2 directory `code` and `systemd_bootfile`.
-
-#### Installation
-1. Shutdown the GroBot.
-2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
-3. Navigate to the USB drive and open the folder `code`.
-4. Inside the `code` folder, delete every existing file and folder in the folder `code` to ensure that there is no old code files that could conflict with the new version. 
-5. Copy all the content of the folder `code` from the extracted GroBot Release zip file to the folder `code` on the USB drive.
-6. Remove the USB drive from the computer and reinsert it into the GroBot.
-
-#### Testing
-This section is for initial testing to ensure that GroBot functions properly after updating its software.
-1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between 9.30 and 18.30, the LCD light should turn on.
-If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
+> Only proceed if SW Ver: 1.1 and FW Ver: 1.0 is shown in System Version screen.
+3. Navigate to `System Info` and press `Update Firmware`. Wait until the process is done.
+4. Once the firmware is updated. The screen should request that the SELECT button be pressed to restart the GroBot. Press SELECT and wait until it restarts.
+5. Once the GroBot boots up and the LCD turns on again, navigate to `System Info`→`System Version` and checks that SW Ver: 1.1 and FW Ver: 1.1 is shown in System Version screen. If it is the firmware is successfully updated.
