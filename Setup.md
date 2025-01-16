@@ -52,6 +52,7 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 This instruction set will update the GroBot from v1.0.4 to v1.1. Please only follow these instructions if you are running GroBot software V1.0.4 or earlier and wish to upgrade to V1.1 or later.
 > [!WARNING]
 > This will reset all settings to factory defaults. Please note down the settings for your enclosure before proceeding so it can be inputted later.
+
 > [!IMPORTANT]
 > These instructions only apply if you are at GroBot software V1.0.4 or earlier and wish to upgrade to V1.1 or later. For installation/upgrades of GroBot software V1.1 or later please see [Installing/Updating GroBot software/firmware](https://github.com/Ulnooweg/GroBot/wiki/Setup#installingupdating-grobot-softwarefirmware)
 
