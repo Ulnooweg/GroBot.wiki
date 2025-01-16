@@ -1,6 +1,7 @@
 # Setup instructions
 > [!IMPORTANT]
 > This instruction is for any GroBot running software 1.1 or higher. For any GroBot running version 1.0.4 or lower please refer to [Setup (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4). For instructions on upgrading from version 1.0.4 or lower to version 1.1 or higher please see [Updating from v1.0.4 to v1.1](https://github.com/Ulnooweg/GroBot/wiki/Setup#updating-from-v104-to-v11).
+
 This file contains instructions for setting up/building the GroBot hardware and software.
 
 ## Hardware
