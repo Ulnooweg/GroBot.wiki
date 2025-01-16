@@ -10,11 +10,11 @@
 ## Usage Instructions
 Please refer to [USING YOUR GROBOT](/User_Manual/USING%20YOUR%20GROBOT.pdf) for instructions on using the GroBot.
 
-## Terminal/SSH Login Password
+## Terminal Login Password
 For login credentials, please consult [USING YOUR GROBOT](/User_Manual/USING%20YOUR%20GROBOT.pdf), section 4.3
 
-## Accessing Terminal (non-SSH)
-There are 2 methods of accessing the terminal on the GroBot. One is via SSH which requires wifi access. Another which will be shown here is through the UART serial connection inteface. (Note: This has to be enabled on the Raspberry Pi OS. It should be enabled on the GroBot supplied by Ulnooweg Education Centre.)
+## Accessing Terminal
+Access to the GroBot underlying operating system via Terminal is archieved through the UART serial connection inteface. (Note: This has to be enabled on the Raspberry Pi OS. It should be enabled on the GroBot supplied by Ulnooweg Education Centre.)
 
 ### Required tools
 * [USB to TTL Serial Cable](https://www.adafruit.com/product/954)
