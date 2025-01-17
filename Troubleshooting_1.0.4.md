@@ -1,6 +1,7 @@
-# Troubleshooting (V1.0.4)
-> [!IMPORTANT]
-> This instruction is for any GroBot running software version 1.0.4 or lower. For any GroBot running version 1.1 or higher please refer to [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting.md)
+> [!WARNING]
+> This document is archived and is no longer updated. It is kept for reference purpose only. It is recommended that users currently on GroBot software V1.0.4 or earlier upgrades to V1.1 or later immediately using instructions in [Setup (Upgrades)](https://github.com/Ulnooweg/GroBot/wiki/Setup_upgrades).
+
+# Troubleshooting
 
 ## Table of Contents
 [Accessing the system log](#accessing-the-system-log)
@@ -12,11 +13,8 @@
 [Bug report](#bug-report-support)
 
 ## Accessing the system log
-> [!IMPORTANT]
-> Previously it is possible to access GroBot underlying OS terminal interface via wifi using SSH. As of V1.1, this is no longer possible and instructions has been deprecated.
-
-To access the system logs for the GroBot, please first access the terminal either via SSH or otherwise (see [Accessing Terminal](https://github.com/Ulnooweg/GroBot/wiki/FAQ#accessing-terminal) and [Terminal Login Password](https://github.com/Ulnooweg/GroBot/wiki/FAQ#terminal-login-password)). Then enter the command:
-> journalctl -u grobot.service -n 1000 --no-pager
+To access the system logs for the GroBot, please first access the terminal either via SSH or otherwise (see [Accessing Terminal (non-SSH)](FAQ.md#accessing-terminal-non-ssh) and [Terminal/SSH Login Password](FAQ.md#terminalssh-login-password)). Then enter the command:
+> journalctl -u grobot.service -n 1000 -r
 * Scroll using the scroll wheel.
 * Press Ctrl+C to exit the log.
 
@@ -27,10 +25,10 @@ If the USB drive is become corrupted, please:
    * pictures
    * data
    * code
-3. Follow the steps to reinstall the GroBot software with factory settings in [setup](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4#installingupdating---reset-grobot-to-factory-settings)
+3. Follow the steps to reinstall the GroBot software with factory settings in [setup](Setup.md#installingupdating---reset-grobot-to-factory-settings)
 
 ## Growth Enclosure Not Working
-For specific troubleshooting steps, refer to [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/blob/main/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
+For specific troubleshooting steps, refer to [USING YOUR GROBOT](/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
 
 ## Bug Report-Support
 If you still encountered an unresolved problem after following the troubleshooting instructions for the GroBot, please either:

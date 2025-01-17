@@ -1,11 +1,12 @@
-# Setup instructions
-> [!IMPORTANT]
-> This instruction is for any GroBot running software 1.0.4 or lower. For any GroBot running version 1.1 or higher please refer to [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup)
+> [!WARNING]
+> This document is archived and is no longer updated. It is kept for reference purpose only. It is recommended that users currently on GroBot software V1.0.4 or earlier upgrades to V1.1 or later immediately using instructions in [Setup (Upgrades)](https://github.com/Ulnooweg/GroBot/wiki/Setup_upgrades).
 
+
+# Setup instructions
 This file contains instructions for setting up/building the GroBot hardware and software.
 
 ## Hardware
-Please refer to [SETTING UP YOUR GROBOT](https://github.com/Ulnooweg/GroBot/tree/main/User_Manual/SETTING%20UP%20YOUR%20GROBOT.pdf) for more details on hardware setup and building instructions.
+Please refer to [SETTING UP YOUR GROBOT](/User_Manual/SETTING%20UP%20YOUR%20GROBOT.pdf) for more details on hardware setup and building instructions.
 
 ## Software
 > [!NOTE]
@@ -20,7 +21,7 @@ This instruction set will install/update the GroBot software while keeping user 
 > Please fully read all instructions carefully before implementing them.
 
 #### Downloads
-1. Download the v1.0.4 release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/tag/v1.0.4-20241101).
+1. Download the latest release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
    - Download the file titled `Release-keepsettings.zip`.
 2. Extract the zip file content. You should see a directory called `Release-keepsettings` containing 2 directory `code` and `systemd_bootfile`.
 
@@ -35,8 +36,8 @@ This instruction set will install/update the GroBot software while keeping user 
 
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
-1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LED light should turn on.
-If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4).
+1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LCD light should turn on.
+If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
 
 ### Installing/Updating - reset GroBot to factory settings
 This instruction set will install/update the GroBot software and reset its setting to factory defaults.
@@ -44,7 +45,7 @@ This instruction set will install/update the GroBot software and reset its setti
 > All settings will be reverted to factory defaults. This action is irreversible
 
 #### Downloads
-1. Download the v1.0.4 release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/tag/v1.0.4-20241101).
+1. Download the latest release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
    - Download the file titled `Release.zip`.
 2. Extract the zip file content. You should see a directory called `Release` containing 2 directory `code` and `systemd_bootfile`.
 
@@ -58,5 +59,5 @@ This instruction set will install/update the GroBot software and reset its setti
 
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
-1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between 9.30 and 18.30, the LED light should turn on.
-If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting_1.0.4).
+1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between 9.30 and 18.30, the LCD light should turn on.
+If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](Troubleshooting.md).
