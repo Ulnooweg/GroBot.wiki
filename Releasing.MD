@@ -21,7 +21,7 @@ This file list steps to make a proper release specific to this project.
    * List all changes under `Changes:` using information from the [changelog file](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CHANGELOG.MD).
    * List all firmware changes under `Firmware Changes:` using information from the [changelog file](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CHANGELOG.MD) if needed.
    * In the `Note:` section, it should contain:
-     - `Please consult [setup file](proper links to setup wiki) for instructions on software installations.`
+     - `Please consult [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) for instructions on software installations.`
      - `The software file "Release.zip" can be verified by the SHA-512 checksum: ...CHECKSUM...`
 8. Add the zip file `Release.zip` as a binary to the release.
 9. Set target to main and the tag to be `vx.y.z` where vx.y.z represent the release version.
