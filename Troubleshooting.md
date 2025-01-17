@@ -30,7 +30,7 @@ If the USB drive is become corrupted, please:
    * `userdata`
      - (note that the data in this folder must be recreated separately than installation steps from step 3, see step 4)
 3. Follow the steps to reinstall the GroBot software in [setup](https://github.com/Ulnooweg/GroBot/wiki/Setup#updating-grobot-software-andor-firmware). Note that after completion of step `5. Copy the content of the folder code extracted from Release.zip into the folder code on USB drive.`, please complete step 4 below before proceeding with step 6 as normal.
-4. As the userdatafolder has been destroyed, it must be restored by:
+4. As the `userdata` folder has been destroyed, it must be restored by:
    1. Download userdata folder from [v1.1 release](https://github.com/Ulnooweg/GroBot/releases/download/v1.1/userdata.V1.1.zip) as  `userdata.V1.1.zip`
    2. Extract the ZIP file, you should see a `userdata` folder.
    3. Copy all the content of the extracted `userdata` folder onto the `userdata` folder on the USB drive.
