@@ -1,6 +1,6 @@
 # Setup instructions
 > [!IMPORTANT]
-> This instruction is for any GroBot running software version 1.1 or higher. For any GroBot running version 1.0.4 or lower please refer to [Setup (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4). For instructions on upgrading from version 1.0.4 or lower to version 1.1 or higher please see [Setup (Upgrades)](https://github.com/Ulnooweg/GroBot/wiki/Setup_upgrades).
+> This instruction is for any GroBot running software version 1.1 or higher. For instructions on upgrading from version 1.0.4 or lower to version 1.1 or higher please see [Setup (Upgrades)](https://github.com/Ulnooweg/GroBot/wiki/Setup_upgrades). For any GroBot running version 1.0.4 or lower please refer to [Setup (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4).
 
 This file contains instructions for setting up/building the GroBot hardware and software.
 
@@ -11,8 +11,12 @@ Please refer to [SETTING UP YOUR GROBOT](https://github.com/Ulnooweg/GroBot/tree
 > [!NOTE]
 > This section currently only goes through the steps necessary to install or update the GroBot software, assuming that a properly configured Raspbeery Pi OS running inside a GroBot hardware already exist. The steps required to completely install GroBot software onto a fresh Raspberry Pi installation will be published at a later date. Please contact [Ulnooweg Education Centre - Engineering Department](mailto:engineering@ulnooweg.ca) for more details.
 
-### Reinstalling/Updating GroBot software and/or firmware
-This instruction set will reinstall/update the GroBot software and, if necessary, update its firmware.
+### Updating GroBot software and/or firmware
+This instruction set will update the GroBot software and, if necessary, update its firmware.
+
+> [!NOTE]
+> For reinstalling the GroBot software, simply follows the instructions for [Downloads](#downloads), [Installation](#installation), and [Testing](#testing) to reinstall the GroBot software.
+
 > [!IMPORTANT]
 > These instructions only apply if you are already running GroBot software V1.1 or later. For upgrading from V1.0.4 or earlier please see [Setup (Upgrades)](https://github.com/Ulnooweg/GroBot/wiki/Setup_upgrades)
 

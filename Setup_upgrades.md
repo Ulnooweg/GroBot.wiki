@@ -2,7 +2,7 @@
 > [!IMPORTANT]
 > This instruction is for upgrading the GroBot software from version 1.0.4 or lower to version 1.1 or higher. For any GroBot running version 1.1 or higher please refer to [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup). For any GroBot running version 1.0.4 or lower please refer to [Setup (V1.0.4)](https://github.com/Ulnooweg/GroBot/wiki/Setup_1.0.4).
 
-This file contains instructions for upgrading the GroBot from V1.0.4 or lower to V1.1 or higher. There are 2 separate steps, upgrading from V1.0.4 to V1.1 including any firmware updates if necessary. Then further upgrades into more recent version after 1.1 if any exists.
+This file contains instructions for upgrading the GroBot from V1.0.4 or lower to V1.1 or higher. There are 2 separate steps, upgrading from V1.0.4 to V1.1 including firmware updates. Then further upgrades into more recent version after 1.1 if any exists.
 
 ## STEP 1: Updating from v1.0.4 to v1.1
 This instruction set will update the GroBot from v1.0.4 to v1.1.
@@ -11,7 +11,7 @@ This instruction set will update the GroBot from v1.0.4 to v1.1.
 > This will reset all settings to factory defaults. Please note down the settings for your enclosure before proceeding so it can be inputted later.
 
 > [!IMPORTANT]
-> These instructions only apply if you are at GroBot software V1.0.4 or earlier and wish to upgrade to V1.1. For installation/upgrades of GroBot software V1.1 or later please see [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup).
+> These instructions only apply if you are at GroBot software V1.0.4 or earlier and wish to upgrade to V1.1. For upgrades of GroBot software V1.1 or later please see [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup).
 
 ### Downloads
 1. Download the V1.1-upgrades release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/tag/v1.1).
@@ -44,3 +44,6 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 3. Navigate to `System Info` and press `Update Firmware`. Wait until the process is done.
 4. Once the firmware is updated. The screen should request that the SELECT button be pressed to restart the GroBot. Press SELECT and wait until it restarts.
 5. Once the GroBot boots up and the LCD turns on again, navigate to `System Info`→`System Version` and checks that SW Ver: 1.1 and FW Ver: 1.1 is shown in System Version screen. If it is the firmware is successfully updated.
+
+## STEP 1: Updating from v1.1 to latest
+This step is only required if there are further GroBot software version beyond 1.1 that has been released. To upgrade from GroBot software version 1.1 onwards, simply follow the instructions in [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup).
