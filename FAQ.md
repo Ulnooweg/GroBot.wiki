@@ -14,7 +14,7 @@ Please refer to [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/tree/main
 For login credentials, please consult [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/tree/main/User_Manual/USING%20YOUR%20GROBOT.pdf), section 4.3
 
 ## Accessing Terminal
-Access to the GroBot underlying operating system via Terminal is archieved through the UART serial connection inteface. (Note: This has to be enabled on the Raspberry Pi OS. It should be enabled on the GroBot supplied by Ulnooweg Education Centre.)
+Access to the GroBot underlying operating system via Terminal is archieved through the UART serial connection inteface. (Note: This has to be enabled on the Raspberry Pi OS. It should already be enabled on the GroBot supplied by Ulnooweg Education Centre.)
 
 ### Required tools
 * [USB to TTL Serial Cable](https://www.adafruit.com/product/954)
