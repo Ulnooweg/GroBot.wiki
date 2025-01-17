@@ -34,7 +34,7 @@ This instruction set will install/update the GroBot software.
 
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
-1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LCD light should turn on.
+1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LED light should turn on.
 If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting).
 
 #### Firmware update
@@ -74,7 +74,7 @@ This instruction set will update the GroBot from v1.0.4 to v1.1. Please only fol
 
 #### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
-1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LCD light should turn on.
+1. Turns the GroBot on. The GroBot LCD should turns on and if the current time is between the sunrise and sunset time (default is 9.30 to 18.30) the LED light should turn on.
 If GroBot does not turns on. Please either attempt to reinstall the GroBot software again or consult [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting).
 
 #### Firmware update from V1.0 to V1.1
