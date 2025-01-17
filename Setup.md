@@ -28,7 +28,7 @@ This instruction set will install/update the GroBot software.
 1. Shutdown the GroBot.
 2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
 3. Navigate to the USB drive, there should be 4 folder `code`, `data`, `userdata`, and `pictures`.
-4. Deleted all the content of the folder `code`. **DO NOT DELETE THE FOLDERS THEMSELVES**
+4. Delete all the content of the folder `code`. **DO NOT DELETE THE FOLDERS THEMSELVES**
 6. Copy the content of the folder `code` extracted from `Release.zip` into the folder `code` on USB drive.
 7. Remove the USB drive from the computer and reinsert it into the GroBot.
 
@@ -66,7 +66,7 @@ This instruction set will update the GroBot from v1.0.4 to v1.1. Please only fol
 2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
 3. Navigate to the USB drive, there should be 3 folder `code`, `data`, and `pictures`.
 4. Inside the `code` folder, opens the file `grobot_cfg.ini` and notes down the current settings.
-5. Deleted all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
+5. Delete all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
 6. Copy the content of the folder `code` extracted from `Release.zip` into the folder `code` on USB drive.
 7. Copy the folder `userdata` extracted from `Release.zip` into the root level of the USB drive.
 8. In the USB drive, there should now be only 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
