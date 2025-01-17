@@ -45,5 +45,5 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 4. Once the firmware is updated. The screen should request that the SELECT button be pressed to restart the GroBot. Press SELECT and wait until it restarts.
 5. Once the GroBot boots up and the LCD turns on again, navigate to `System Info`→`System Version` and checks that SW Ver: 1.1 and FW Ver: 1.1 is shown in System Version screen. If it is the firmware is successfully updated.
 
-## STEP 1: Updating from v1.1 to latest
+## STEP 2: Updating from v1.1 to latest
 This step is only required if there are further GroBot software version beyond 1.1 that has been released. To upgrade from GroBot software version 1.1 onwards, simply follow the instructions in [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup).
