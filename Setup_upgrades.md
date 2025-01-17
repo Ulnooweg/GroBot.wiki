@@ -22,12 +22,13 @@ This instruction set will update the GroBot from v1.0.4 to v1.1.
 1. Shutdown the GroBot.
 2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
 3. Navigate to the USB drive, there should be 3 folder `code`, `data`, and `pictures`.
-4. Inside the `code` folder, opens the file `grobot_cfg.ini` and notes down the current settings.
-5. Delete all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
-6. Copy the content of the folder `code` extracted from `Release.V1.1-upgrades.zip` into the folder `code` on USB drive.
-7. Copy the folder (**the entire folder not just the content**) `userdata` extracted from `Release.V1.1-upgrades.zip` into the root level of the USB drive.
-8. In the USB drive, there should now be only 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
-9. Remove the USB drive from the computer and reinsert it into the GroBot.
+4. Create a new folder called `userdata`, there should now be 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
+5. Inside the `code` folder, opens the file `grobot_cfg.ini` and notes down the current settings.
+6. Delete all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
+7. Copy the content of the folder `code` extracted from `Release.V1.1-upgrades.zip` into the folder `code` on USB drive.
+8. Copy the content of the folder `userdata` extracted from `Release.V1.1-upgrades.zip` into the folder `userdata` on USB drive.
+9. In the USB drive, there should now be only 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
+10. Remove the USB drive from the computer and reinsert it into the GroBot.
 
 ### Testing
 This section is for initial testing to ensure that GroBot functions properly after updating its software.
@@ -36,7 +37,7 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 
 ### Firmware update from V1.0 to V1.1
 > [!IMPORTANT]
-> Firmware update is only required when instructed. Only conduct firmware update when it is mentioned in release note. Always check the current firmware version and only updates if necessary. In this instance, upgrades of GroBot software from V1.0.4 to V1.1 also necessitates firmware upgrades from V1.0 to V1.1 as well.
+> Firmware update is only required when instructed. Only conduct firmware update when it is mentioned in release note. Always check the current firmware version and only updates if necessary. **In this instance, upgrades of GroBot software from V1.0.4 to V1.1 also necessitates firmware upgrades from V1.0 to V1.1 as well.**
 1. Turn the GroBot on and waits until the LCD turns on. It should be green with the current time displayed.
 2. Navigate to `System Info`→`System Version`. The screen should display the current software version (SW Ver) and firmware version (FW Ver). Ensure these are 1.1 and 1.0 respectively.
 > [!WARNING]
