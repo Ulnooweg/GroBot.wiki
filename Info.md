@@ -93,6 +93,7 @@ The GroBot software itself is separated off into multiple files, henceforth call
     - Provide functions that update the GroBot firmware which, in this case, is the underlying OS including the GroBot systemd process parameters.
     - Will check the current firmware version from the persistent ulnoowegdat file and skips any firmware update previously done.
     - Contains the function grobotfwupdate() that updates the firmware when called.
+
 For more details please navigate to each module codefile, each should have a detailed explanation of their input, output, and functions.
 
 ### Non-code Filelist
