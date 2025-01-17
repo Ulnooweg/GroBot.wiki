@@ -159,7 +159,7 @@ This section lists some specification for the LCD interface.
 #### Navigation
 The LCD is controlled by 5 navigation buttons:
 * Up, Down - Navigation buttons or change value (context dependent)
-* Left, Right - Change value
+* Left, Right - Navigation buttons or change value (context dependent)
 * Select - Select the current options displayed
 
 #### LCD Backlight Colour Coding
