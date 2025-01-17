@@ -184,5 +184,5 @@ These logs will be exported to file every time the GroBot starts up or can be ma
 
 The following lists the error codes/message that will be output to the process log file:
 
-- Generally, warning by the GroBot code itself is prefixed by Warning followed by details on the error.
+- Generally, warning by the GroBot code itself is prefixed by `Warning` followed by details on the error.
 - Please contact [Ulnooweg Education Centre - Engineering Department](mailto:engineering@ulnooweg.ca) for more detailed information on the error, their meaning, and possible resolution.
