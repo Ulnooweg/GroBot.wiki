@@ -16,7 +16,7 @@ This instruction set will update the GroBot from v1.0.4 to v1.1.
 ### Downloads
 1. Download the V1.1-upgrades release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/tag/v1.1).
    - Download the file titled `Release.V1.1-upgrades.zip`.
-2. Extract the zip file content. You should see 2 directory `code` and `userdata`.
+2. Extract the zip file content to a temporary location. You should see 2 directory `code` and `userdata`.
 
 ### Installation
 1. Shutdown the GroBot.
@@ -25,7 +25,7 @@ This instruction set will update the GroBot from v1.0.4 to v1.1.
 4. Inside the `code` folder, opens the file `grobot_cfg.ini` and notes down the current settings.
 5. Delete all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
 6. Copy the content of the folder `code` extracted from `Release.V1.1-upgrades.zip` into the folder `code` on USB drive.
-7. Copy the folder `userdata` extracted from `Release.V1.1-upgrades.zip` into the root level of the USB drive.
+7. Copy the folder (**the entire folder not just the content**) `userdata` extracted from `Release.V1.1-upgrades.zip` into the root level of the USB drive.
 8. In the USB drive, there should now be only 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
 9. Remove the USB drive from the computer and reinsert it into the GroBot.
 

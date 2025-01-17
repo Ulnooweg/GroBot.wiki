@@ -23,7 +23,7 @@ This instruction set will update the GroBot software and, if necessary, update i
 #### Downloads
 1. Download the latest release of the GroBot software from [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
    - Download the file titled `Release.zip`.
-2. Extract the zip file content. You should see a directory `code`.
+2. Extract the zip file content to a temporary location. You should see a directory `code`.
 
 #### Installation
 1. Shutdown the GroBot.
