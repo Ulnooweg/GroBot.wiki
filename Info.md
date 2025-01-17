@@ -73,7 +73,7 @@ The GroBot software itself is separated off into multiple files, henceforth call
    - Contains callable function growlighton() and growlightoff() which turns growlight on or off.
 9. grobotpicam.py
    - Provide functions that take image of the grow area using Pi camera and annotate it with a timestamp.
-   - This function, even if called, only ran if Picamera turned on by setting the configuration CameraSet is set to 1.
+   - This function, even if called, only ran if Picamera turned on by setting the configuration `CameraSet` to 1.
    - Requires imagemagick to be installed to the system as an external non-python software.
    - Contains callable function picam_capture() which takes picture using pi camera and use imagemagick to annotate the picture with timestamp.
 10. sensorfeed.py
