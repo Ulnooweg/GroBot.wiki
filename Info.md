@@ -178,7 +178,8 @@ The LCD interface is managed by several functions in the lcddispfunc.py module:
 * update_display(): Refreshes the LCD with current information.
 
 ### Error Logging
-The GroBot have error logging capabilities. Error are logged in the process log before the GroBot process will attempt to be restarted
+The GroBot have error logging capabilities. Errors, if occured, are logged in the process log before the GroBot process will attempt to restart.
+
 These logs will be exported to file every time the GroBot starts up or can be manually exported through the LCD.
 
 The following lists the error codes/message that will be output to the process log file:
