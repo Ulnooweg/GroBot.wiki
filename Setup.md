@@ -42,7 +42,7 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 > [!IMPORTANT]
 > Firmware update is only required when instructed. Only conduct firmware update when it is mentioned in release note. Always check the current firmware version and only updates if necessary.
 1. Turn the GroBot on and waits until the LCD turns on. It should be green with the current time displayed.
-2. Navigate to `System Info`→`System Version`. The screen should display the current software version (SW Ver) and firmware version (FW Ver). Ensure that SW Ver: displays the latest software version displayed in [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
+2. Navigate to `System Info`→`System Version`. After selecting `System Version` the screen should display the current software version (SW Ver) and firmware version (FW Ver). Ensure that SW Ver: displays the latest software version displayed in [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
 > [!WARNING]
 > Only proceed if SW Ver: is latest and FW Ver: is below the version shown in [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
 3. Navigate to `System Info` and press `Update Firmware`. Wait until the process is done.
