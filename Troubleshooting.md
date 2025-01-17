@@ -24,10 +24,11 @@ To access the system logs for the GroBot, please:
 If the USB drive is become corrupted, please:
 1. Reformat it into FAT32. On Windows, this can be done via the Raspberry Pi imager then choosing `ERASE` under Operating Systems option.
 2. Afterwards, create 3 folders in the FAT32 USB drive. Ensure it is spelled properly in all lower case:
-   * pictures
-   * data
-   * code
-   * userdata (note that the data in this folder must be recreated separately than installation steps from step 3, see step 4)
+   * `pictures`
+   * `data`
+   * `code`
+   * `userdata`
+     - (note that the data in this folder must be recreated separately than installation steps from step 3, see step 4)
 3. Follow the steps to reinstall the GroBot software in [setup](https://github.com/Ulnooweg/GroBot/wiki/Setup#installingupdating-grobot-softwarefirmware) with an additional step after step 7 under Installation below.
 4. As the userdatafolder has been destroyed, it must be restored by:
    1. Download userdata folder from [v1.1 release](https://github.com/Ulnooweg/GroBot/releases/download/v1.1/userdata.V1.1.zip) as  `userdata.V1.1.zip`
