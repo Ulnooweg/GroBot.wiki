@@ -50,7 +50,7 @@ The GroBot software itself is separated off into multiple files, henceforth call
    - There are no callable functions but this code will call imported functions from other modules to do job as required based on the schedule and sensor readings. For example calling a function to turn on the light at sunrise time.
 2. BoardMOSTFETReset.py
    - MOSFET gate reset file. This code runs with highest priority on boot and immediately force all MOSFET gate into False (open circuit) state to ensure they are not at random float value which could create excessive heating.
-   - There are no callable function. This code is part of the main GroBot loop and should only be called once during boot.
+   - Contains function grobotboot() called by the main GroBot loop and should only be called once during boot.
 3. config.py 
    - Provides functions to read and manipulate configuration file grobot_cfg.ini and database file ulnoowegdat and softver.
    - Functions include read_config(), get_plant_settings(), update_config(section, parameter, value), readcsv(csventryname), writecsv(csventryname,csventryvalue), writecsvnote(csventryname,csventryvalue,csventrynote), readcsv_softver(csventryname), and writecsvnewrow(col1,col2,col3).
