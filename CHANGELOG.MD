@@ -47,8 +47,9 @@ First release version
 
 ## Firmware Update
 ### V1.1-FW
-Comment out SystemMaxUse so it is back to default of 4GB log to increasing logging limit and ensure smoother troubleshooting.<br/>
-Turn off wifi<br/>
-Turn off Bluetooth<br/>
-Update grobot systemd unit file to implement restart rate limit<br/>
-Removed unused grobotboot systemd process<br/>
+The following changes are made to the underlying linux systems:
+- Comment out `SystemMaxUse` so it is back to default of 4GB log to increasing logging limit and ensure smoother troubleshooting.<br/>
+- Turn off wifi using rfkill.<br/>
+- Turn off Bluetooth using rfkill.<br/>
+- Update grobot systemd unit file to implement restart rate limit.<br/>
+- Removed unused grobotboot systemd process and associated unit file and symbolic link.<br/>
