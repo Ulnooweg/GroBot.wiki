@@ -21,13 +21,13 @@ This instruction set will update the GroBot from v1.0.4 to v1.1.
 ### Installation
 1. Shutdown the GroBot.
 2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
-3. Navigate to the USB drive, there should be 3 folder `code`, `data`, and `pictures`.
+3. Navigate to the USB drive, confirm there are 3 folder `code`, `data`, and `pictures`.
 4. Create a new folder called `userdata`, there should now be 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
-5. Inside the `code` folder, opens the file `grobot_cfg.ini` and notes down the current settings.
+5. Inside the `code` folder, open the file `grobot_cfg.ini` and note down the current settings. **The reset will remove all user settings.**
 6. Delete all the content of the folder `code`, `data`, and `pictures`. **DO NOT DELETE THE FOLDERS THEMSELVES**
 7. Copy the content of the folder `code` extracted from `Release.V1.1-upgrades.zip` into the folder `code` on USB drive.
 8. Copy the content of the folder `userdata` extracted from `Release.V1.1-upgrades.zip` into the folder `userdata` on USB drive.
-9. In the USB drive, there should now be only 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
+9. In the USB drive, confirm there are now 4 folder: `code`, `data`, `userdata`, and `pictures` in the root level.
 10. Remove the USB drive from the computer and reinsert it into the GroBot.
 
 ### Testing
@@ -45,7 +45,7 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 3. Navigate to `System Info` and press `Update Firmware`. Wait until the process is done.
 4. Once the firmware is updated. The screen should request that the SELECT button be pressed to restart the GroBot. Press SELECT and wait until it restarts.
 > [!NOTE]
-> After pressing `SELECT` button the system will reboot itself. This will not be shown as the screen will remain on the press select to reboot page until the system actually reboots. So after pressing `SELECT` please be patient and wait a few minutes, the GroBot should be back to the main page displaying current time again.
+> After pressing `SELECT` button the system will reboot itself, **however the screen will not change when you press `SELECT`**. It will remain on the "press select to reboot" page until the system actually reboots, when the light will flicker once and the GroBot will go back to the main page displaying current time again. After pressing `SELECT` please be patient and wait a few minutes for this process to happen.
 5. Once the GroBot boots up and the LCD turns on again, navigate to `System Info`→`System Version` and checks that SW Ver: 1.1 and FW Ver: 1.1 is shown in System Version screen. If it is the firmware is successfully updated.
 
 ## STEP 2: Updating from v1.1 to latest

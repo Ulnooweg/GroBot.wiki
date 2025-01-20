@@ -28,7 +28,7 @@ This instruction set will update the GroBot software and, if necessary, update i
 #### Installation
 1. Shutdown the GroBot.
 2. Remove the USB drive from the GroBot Raspberry Pi and plug it in to the computer.
-3. Navigate to the USB drive, there should be 4 folder `code`, `data`, `userdata`, and `pictures`.
+3. Navigate to the USB drive, confirm there are 4 folder `code`, `data`, `userdata`, and `pictures`.
 4. Delete all the content of the folder `code`. **DO NOT DELETE THE FOLDERS THEMSELVES**
 6. Copy the content of the folder `code` extracted from `Release.zip` into the folder `code` on USB drive.
 7. Remove the USB drive from the computer and reinsert it into the GroBot.
@@ -47,6 +47,6 @@ If GroBot does not turns on. Please either attempt to reinstall the GroBot softw
 > Only proceed if SW Ver: is latest and FW Ver: is below the version shown in [the release page](https://github.com/Ulnooweg/GroBot/releases/latest).
 3. Navigate to `System Info` and press `Update Firmware`. Wait until the process is done.
 > [!NOTE]
-> After pressing `SELECT` button the system will reboot itself. This will not be shown as the screen will remain on the press select to reboot page until the system actually reboots. So after pressing `SELECT` please be patient and wait a few minutes, the GroBot should be back to the main page displaying current time again.
+> After pressing `SELECT` button the system will reboot itself, **however the screen will not change when you press `SELECT`**. It will remain on the "press select to reboot" page until the system actually reboots, when the light will flicker once and the GroBot will go back to the main page displaying current time again. After pressing `SELECT` please be patient and wait a few minutes for this process to happen.
 4. Once the firmware is updated. The screen should request that the SELECT button be pressed to restart the GroBot. Press SELECT and wait until it restarts.
 5. Once the GroBot boots up and the LCD turns on again, navigate to `System Info`→`System Version` and checks that the System Version screen shows SW Ver: that is latest and FW Ver: that is also latest according to [the release page](https://github.com/Ulnooweg/GroBot/releases/latest). If it is the firmware is successfully updated.
