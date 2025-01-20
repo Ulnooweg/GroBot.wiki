@@ -1,7 +1,7 @@
 # Releasing instructions
 This file list steps to make a proper release specific to this project.
 
-1. Make sure the [changelog file](https://github.com/Ulnooweg/GroBot/tree/main/Docs/CHANGELOG.MD) is updated with the version about to be released and that the [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) is updated with appropriate instructions for release version. This include any firmware updates made.
+1. Make sure the [changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG) is updated with the version about to be released and that the [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) is updated with appropriate instructions for release version. This include any firmware updates made.
 2. Make sure all the versions in the code has been properly updated:
    - Make sure any files in userdata are not touched or pushed to update, including fw_version in ulnoowegdat.
    - All `#Version: x.y` in codefiles
@@ -18,8 +18,8 @@ This file list steps to make a proper release specific to this project.
      - Firmware version is the latest that is updated to by the file updatefw.py
    * Body contains `GroBot software update version x.y, Firmware version m.n` as first line in the body.
    * Use \[!Important\] tag as appropriate. If used it should be followed by a **Bolded** header and content in separate line.
-   * List all changes under `Changes:` using information from the [changelog file](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CHANGELOG.MD).
-   * List all firmware changes under `Firmware Changes:` using information from the [changelog file](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CHANGELOG.MD) if needed.
+   * List all changes under `Changes:` using information from the [changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG).
+   * List all firmware changes under `Firmware Changes:` using information from the [changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG) if needed.
    * In the `Note:` section, it should contain:
      - `Please consult [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) for instructions on software installations.`
      - `The software file "Release.zip" can be verified by the SHA-512 checksum: ...CHECKSUM...`
