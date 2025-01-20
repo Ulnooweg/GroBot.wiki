@@ -16,6 +16,7 @@ This file lists all the historical changelogs of the project as published public
 ## Programs Changelogs
 ### V1.1
 General GroBot stability improvements to enhance the user's experience.
+
 Additional features including:
 - LCD button press action has been unified to be more consistent.
 - Added button to immediately record current readings to excel output file (this operation is usually done at XX:25)
