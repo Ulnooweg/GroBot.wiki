@@ -17,3 +17,11 @@ Some known issues expected to be mitigated in V1.2 includes:
 - Camera is not working if installed. (#45)
 - In some instance, GroBot code do not restart as expected and requires a hard system reset. (#37)
 - Water level sensor is not working as expected. (#16)
+
+## Not expected to be mitigated
+Some known issues not expected to be mitigated includes:
+- Screen turns into alien character (a%$@#du) in some rare instances upon coming into contact with the user's finger:
+  * This may possibly be due to static electricity between the user and the screen.
+  * The plastic shielding around the screen and buttons should provide some protection against static electricity from direct contact but in some rare occurrences the problem may persist.
+  * Recommended to avoid placing GroBot in carpeted or high static environment and to ground yourself before using the GroBot.
+  * If this issue pops up, please turn the GroBot off and on again using the power switch to cold-reboot the system.
