@@ -4,6 +4,7 @@
 ## User Information
 [Info](https://github.com/Ulnooweg/GroBot/wiki/Info)<br/>
 [Changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG)<br/>
+[Known Issues](https://github.com/Ulnooweg/GroBot/wiki/Known_issues)
 [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup)<br/>
 [FAQ](https://github.com/Ulnooweg/GroBot/wiki/FAQ)<br/>
 [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting)<br/>

@@ -1,6 +1,8 @@
 # Changelog
 This file lists all the historical changelogs of the project as published publicly on this Github repository.
 
+Note: The (#XX) represent github issues related to the problem. For example (#13) represent issues number 13 in the [GroBot issues tracker](https://github.com/Ulnooweg/GroBot/issues) which is accessible by appending the number after issues like `https://github.com/Ulnooweg/GroBot/issues/13` for issues (#13).
+
 ## Table of Contents
 ### Programs Changelogs
 [V1.1](#v11)
