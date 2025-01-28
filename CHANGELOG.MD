@@ -5,6 +5,8 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 
 ## Table of Contents
 ### Programs Changelogs
+[V1.2](#v12)
+
 [V1.1](#v11)
 
 [V1.0.4](#v104)
@@ -16,6 +18,10 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 
 
 ## Programs Changelogs
+### V1.2
+General GroBot stability improvements to enhance the user's experience.
+
+
 ### V1.1
 General GroBot stability improvements to enhance the user's experience.
 

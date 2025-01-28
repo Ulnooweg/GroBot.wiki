@@ -62,7 +62,7 @@ The GroBot software itself is separated off into multiple files, henceforth call
    - Contains a callable diopinset() function that will return pins and sensors that has been set up as a tuple of objects.
 6. fancontrol.py
    - Provide functions to turn enclosure fan on or off.
-   - Contains callable function fanon(t) and fanoff() which turns fan on for t seconds or off.
+   - Contains callable function fanon(t), fanmanon(), fanoff() which turns fan on for t seconds, on indefinitely, or off.
 7. lcddispfunc.py
    - Manages the LCD display interactions, including menu navigation and manual control options. 
    - Provides functions for setting LCD color, debouncing button inputs, and handling the main menu, settings menu, and manual control menu. 
@@ -85,7 +85,7 @@ The GroBot software itself is separated off into multiple files, henceforth call
     - Contains cllable function checktimebetween(starttime, endtime) that returns True or False based on if current time is between starttime and endtime or not.
 12. watercontrol.py
     - Provide functions that controls the irrigation system.
-    - Contain functions autorain(mmrain) and stopwater() which checks if water level is sufficient, turns on the pump and water for an amount of time corresponding to input mm of rain or stop the current watering process.
+    - Contain functions autorain(mmrain), startwater(), and stopwater() which checks if water level is sufficient, turns on the pump and water for an amount of time corresponding to input mm of rain, starts the pump to water indefinitely, or stop the current watering process.
 13. logoutput.py
     - Provide functions that exports the systemd log for grobot process to a persistent file logfile.log.
     - Contain functions logtofile() which writes the last 1000 entries of the current grobot process log to file, with the most recent entries on top.
