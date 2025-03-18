@@ -7,6 +7,7 @@
 [Known Issues](https://github.com/Ulnooweg/GroBot/wiki/Known_issues)<br/>
 [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup)<br/>
 [FAQ](https://github.com/Ulnooweg/GroBot/wiki/FAQ)<br/>
+[Multilingual](https://github.com/Ulnooweg/GroBot/wiki/Multilingual)<br/>
 [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting)<br/>
 
 ## Developer Information

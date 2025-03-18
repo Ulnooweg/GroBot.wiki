@@ -14,6 +14,8 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 [V1.0.3](#v103)
 
 ### Firmware Updates
+[V1.2](#v12-fw)
+
 [V1.1](#v11-fw)
 
 
@@ -21,6 +23,22 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 ### V1.2
 General GroBot stability improvements to enhance the user's experience.
 
+Additional features including:
+- Manual fan control now turns it on for fixed 10s instead of default 30s.
+- Reduce log clutter by suppressing GroBot camera output to command line.
+- GroBot camera timestamp now uses ISO 8601 format as defined by the Government of Canada.
+- Implemented thread locking for file access to prevent race condition potential causing failure.
+- Implemented automatic restarts after errors occured.
+- Implemented LCD display error handling. The display will now change to read upon encountering and error which may requires a system reboot. This also implemented additional lcd function code in a separate file to prevent import loops.
+- Code cleanup.
+- Multiligual translation. The GroBot now support changing the display text using a dictionary file. For more information please see [Multilingual](https://github.com/Ulnooweg/GroBot/wiki/Multilingual).
+- Flag-based execution. This ensures the GroBot will attempt to retry its last unfinished action again even after a reboot or power loss.
+- Improved paraellism. Implement proper thread naming and checking so that a thread is not spawned if a thread of the same name exists, preventing concurrent action on the same actuator.
+
+Bugfixes including:
+* Properly implement sudo call in lcddispfunc to fix errors in some edge cases.
+* Fix unintended colour change when using the LCD display by removing unneeded multi-threading.
+* Fix a bug which may occur during data export operation to datalog excel xlsx file. The Excel file has been deprecated and datalogging now output to a standard, comma-delimited, csv file instead.
 
 ### V1.1
 General GroBot stability improvements to enhance the user's experience.
@@ -55,9 +73,15 @@ Documentation update.
 First release version
 
 ## Firmware Update
+### V1.2-FW
+The following changes are made to the underlying linux systems:
+- Update grobot systemd unit file to properly implement rate limit.<br/>
+- Remove unattended upgrades and related packages to improve system stability.<br/>
+- Remove old datalog.xlsx file.<br/>
+
 ### V1.1-FW
 The following changes are made to the underlying linux systems:
-- Comment out `SystemMaxUse` so it is back to default of 4GB log to increasing logging limit and ensure smoother troubleshooting.<br/>
+- Comment out `SystemMaxUse` so it is back to default of 4GB log to increasing logging limit and ensure smoother troubleshooting.<br>
 - Turn off wifi using rfkill.<br/>
 - Turn off Bluetooth using rfkill.<br/>
 - Update grobot systemd unit file to implement restart rate limit.<br/>
