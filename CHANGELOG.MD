@@ -34,11 +34,13 @@ Additional features including:
 - Multiligual translation. The GroBot now support changing the display text using a dictionary file. For more information please see [Multilingual](https://github.com/Ulnooweg/GroBot/wiki/Multilingual).
 - Flag-based execution. This ensures the GroBot will attempt to retry its last unfinished action again even after a reboot or power loss.
 - Improved paraellism. Implement proper thread naming and checking so that a thread is not spawned if a thread of the same name exists, preventing concurrent action on the same actuator.
+- Limited picture size from GroBot to 512kb to save space.
 
 Bugfixes including:
 * Properly implement sudo call in lcddispfunc to fix errors in some edge cases.
 * Fix unintended colour change when using the LCD display by removing unneeded multi-threading.
 * Fix a bug which may occur during data export operation to datalog excel xlsx file. The Excel file has been deprecated and datalogging now output to a standard, comma-delimited, csv file instead.
+* Changed timezone to UTC from AST/ADT to avoid unintended automatic daylight switching that is only based on Atlantic region.
 
 ### V1.1
 General GroBot stability improvements to enhance the user's experience.
