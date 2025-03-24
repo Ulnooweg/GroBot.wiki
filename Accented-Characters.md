@@ -27,4 +27,4 @@ The following image shows how the current accented characters map to integers in
 ![Screenshot 2025-03-24 102032](https://github.com/user-attachments/assets/7e9bc2e3-7aa0-452f-9f57-c69aed63ac50)
 
 > [!NOTE]
-> In `config.py` there are 8 lines that change characters to their appropriate custom character. The first one should always reference the `editedcsventryvalue` to the `csventryvalue`. The next 7 lines recursively replace custom characters in no particular order. In other words, it does not matter which character is being replaced first.
+> In `config.py` there are 8 lines that change characters to their appropriate custom character. The first one should always reference the `editedcsventryvalue` to the `csventryvalue`. The next 7 lines replace custom characters in no particular order. In other words, it does not matter which character is being replaced first.
