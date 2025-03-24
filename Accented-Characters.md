@@ -9,7 +9,7 @@ There are currently 8 supported characters that come with v1.2: `é,à,è,ê,ô,
 If you wish to change the supported accented characters, you must edit `lcddispfunc.py` and `config.py` accordingly. In version `1.2`, lines 60 - 132 in `lcddispfunc.py` specify the custom characters through the function `create_char()`. Two parameters are required to create a custom character: an integer from 0-7 that specifies which CGRAM slot is to be occupied, and a 5x8 array that maps the pixels using binary instructions. The following is an example of arrays mapped to look like 'é', mapped to location 5:
 
 `# Accented é
-lcd.create_char(0, [0b00010,
+lcd.create_char(5, [0b00010,
                    0b00100,
                    0b01110,
                    0b10001,
