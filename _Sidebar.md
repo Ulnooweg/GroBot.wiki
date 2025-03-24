@@ -8,8 +8,7 @@
 [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup)<br/>
 [FAQ](https://github.com/Ulnooweg/GroBot/wiki/FAQ)<br/>
 [Multilingual](https://github.com/Ulnooweg/GroBot/wiki/Multilingual)<br/>
-- [Accented Characters](https://github.com/Ulnooweg/GroBot/wiki/Accented-Characters)<br/>
-
+[Accented Characters](https://github.com/Ulnooweg/GroBot/wiki/Accented-Characters)<br/>
 [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting)<br/>
 
 ## Developer Information
