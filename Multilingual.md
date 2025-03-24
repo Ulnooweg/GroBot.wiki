@@ -10,7 +10,7 @@ To translate the `dictionary`, go through each listed statement and replace them
 
 ## Hardware Limitations
 > [!WARNING]
-> The LCD screen currently used with v1.2 cannot display certain characters. To fix this, custom ones are imported to resemble characters in other languages. See the section on (Accented Characters)[https://github.com/Ulnooweg/GroBot/wiki/Accented-Characters] for the list of supported characters.
+> The LCD screen currently used with v1.2 cannot display certain characters. To fix this, custom ones are imported to resemble characters in other languages. See the section on [Accented Characters](https://github.com/Ulnooweg/GroBot/wiki/Accented-Characters) for the list of supported characters, and support on changing characters to your needs.
 Any word/statement listed in the `dictionary` cannot exceed 16 characters (including spaces) due to the size limitation of the 16x2 LCD screen. We ask that any statements imported stay within this limit.
 
 
