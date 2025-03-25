@@ -5,6 +5,9 @@ The GroBot now support multilingual operations by changing the text displayed on
 ### Using premade dictionary files
 A number of premade dictionary files are made available under `Software`→`translations` folder, it is linked [here](https://github.com/Ulnooweg/GroBot/tree/main/Software/translations). The folder will contain dictionary file with the name structure `dictionary_xx_Para_vN.n` where `xx` = language code of the translation, `Para` = additional notes such as machine telling that it has been machine translated, and `vN.n` denoting the GroBot software version it is made for.
 
+> [!WARNING]
+> When downloading a premade dictionary file, please ensure that you are downloading the correct version for your current GroBot software or the LCD screen may not display correctly.
+
 To use the premade file, simply:
 1. Download the files you wish to use from the `translations` folder and rename it `dictionary` with no file extension.
 2. Power down, remove the USB from the GroBot, and insert it into a computer.
