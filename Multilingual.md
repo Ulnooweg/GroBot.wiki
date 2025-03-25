@@ -2,7 +2,18 @@
 The GroBot now support multilingual operations by changing the text displayed on the LCD screen. A new csv file called `dictionary` located in the `code` folder in the USB drive lists all of the statements that are displayed on the LCD screen which can be localized, including: menus, options, firmware, etc. Changing the text in this file will directly affect the text displayed.
 
 ## Translating the Dictionary
-To translate the `dictionary`, go through each line and replace the statement portion with the translated text. Each line entry in `dictionary` file is associated with a unique `textid`. For example: `131,Light On Now` has a `textid` of `131` that corresponds to statement `Light On Now`.
+### Using premade dictionary files
+A number of premade dictionary files are made available under `Software`→`translations` folder, it is linked [here](https://github.com/Ulnooweg/GroBot/tree/main/Software/translations). The folder will contain dictionary file with the name structure `dictionary_xx_Para_vN.n` where `xx` = language code of the translation, `Para` = additional notes such as machine telling that it has been machine translated, and `vN.n` denoting the GroBot software version it is made for.
+
+To use the premade file, simply:
+1. Download the files you wish to use from the `translations` folder and rename it `dictionary` with no file extension.
+2. Power down, remove the USB from the GroBot, and insert it into a computer.
+3. In the `code` directory in the GroBot, delete the existing `dictionary file`.
+4. Copy the downloaded `dictionary` file into the `code` folder on the USB.
+5. Plug the USB into the GroBot and turns it on. It is now translated.
+
+### Manual Translations
+To translate the `dictionary` file manually, go through each line and replace the statement portion with the translated text. Each line entry in `dictionary` file is associated with a unique `textid`. For example: `131,Light On Now` has a `textid` of `131` that corresponds to statement `Light On Now`.
 
 To translate the display text:
 1. Power off the GroBot, remove the USB drive, and plugs it in to a computer.
