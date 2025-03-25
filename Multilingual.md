@@ -3,7 +3,10 @@ The GroBot now support multilingual operations by changing the text displayed on
 
 ## Translating the Dictionary
 ### Using premade dictionary files
-A number of premade dictionary files are made available under `Software`→`translations` folder, it is linked [here](https://github.com/Ulnooweg/GroBot/tree/main/Software/translations). The folder will contain dictionary file with the name structure `dictionary_xx_Para_vN.n` where `xx` = language code of the translation, `Para` = additional notes such as machine telling that it has been machine translated, and `vN.n` denoting the GroBot software version it is made for.
+A number of premade dictionary files are made available under `Software`→`translations` folder, it is linked [here](https://github.com/Ulnooweg/GroBot/tree/main/Software/translations). The folder will contain dictionary file with the name structure `dictionary_xx_Para_vN.n` where:
+- `xx` = language code of the translation using ISO 639, with exception to Mi'kmaq which uses mq
+- `Para` = additional notes such as machine denoting that it has been machine translated
+- `vN.n` denoting the GroBot software version it is made for where N.n = version number (1.1, 1.2 etc,)
 
 > [!WARNING]
 > When downloading a premade dictionary file, please ensure that you are downloading the correct version for your current GroBot software or the LCD screen may not display correctly.
