@@ -17,8 +17,13 @@ This file list steps to make a proper release specific to this project.
      - Note that software and firmware version may differ.
      - Firmware version is the latest that is updated to by the file updatefw.py
    * Body contains `GroBot software update version x.y, Firmware version m.n` as first line in the body.
-   * Use \[!Important\] tag as appropriate. If used it should be followed by a **Bolded** header and content in separate line.
+   * Use \[!Important\] tag as appropriate. If used it should be followed by a **Bolded** header and content in separate line. For example for firmware update containing releases use:
+   ```
+   > [!IMPORTANT]
+   > **Firmware Update**
+   > This update includes firmware update to V1.2. Please follow the appropriate instructions in the [wiki page for Setup - Firmware update](https://github.com/Ulnooweg/GroBot/wiki/Setup#firmware-update) after the software update has been installed.
    * List all changes under `Changes:` using information from the [changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG).
+   ```
    * List all firmware changes under `Firmware Changes:` using information from the [changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG) if needed.
    * In the `Note:` section, it should contain:
      - `Please consult [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) for instructions on software installations.`
