@@ -21,7 +21,7 @@ This file list steps to make a proper release specific to this project.
    ```
    > [!IMPORTANT]
    > **Firmware Update**
-   > This update includes firmware update to Vm.2n. Please follow the appropriate instructions in the [wiki page for Setup - Firmware update](https://github.com/Ulnooweg/GroBot/wiki/Setup#firmware-update) after the software update has been installed.
+   > This update includes firmware update to Vm.n. Please follow the appropriate instructions in the [wiki page for Setup - Firmware update](https://github.com/Ulnooweg/GroBot/wiki/Setup#firmware-update) after the software update has been installed.
    ```
    * List all changes under `Changes:` using information from the [changelog](https://github.com/Ulnooweg/GroBot/wiki/CHANGELOG).
      - It should be in a collapsible header using the format:
