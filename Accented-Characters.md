@@ -2,7 +2,7 @@
 > [!IMPORTANT]
 > Due to the hardware limitations of the LCD screen only 8 accented characters are supported at a given time. This means if you wish to add translated text, you must check for any unsupported characters.
 
-There are currently 8 supported characters that come with v1.2: `é,à,è,ê,ô,û,â` and `ɨ`. These were selected due to their frequency in the French language. However, not all words in French may be supported. Each one of these characters are created using the `create_char()` function.
+There are currently 8 supported characters that come with v1.2: `é,à,è,ê,ô,û,â` and `ɨ` (all in lower-case only). These were selected due to their frequency in the French language. However, not all words in French may be supported. Each one of these characters are created using the `create_char()` function.
 
 
 ## Changing Accents
