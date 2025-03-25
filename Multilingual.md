@@ -10,7 +10,7 @@ To translate the display text:
 3. Open the `dictionary` file in a text editor.
 4. Find the line containing the text you want to translate, it should be in the format `textid,statement`.
 > [!WARNING]
-> Ensure that the translation only contains special accented characters `é,à,è,ê,ô,û,â` for French and `ɨ` for Mi'kmaq.
+> Ensure that the translation only contains special lower-case accented characters `é,à,è,ê,ô,û,â` for French and `ɨ` for Mi'kmaq.
 
 > [!WARNING]
 > The screen can only display 16 character (space included) per line, ensure that the translated text is only 16 characters long when spaces are included or the text may not be displayed properly.
