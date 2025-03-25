@@ -20,9 +20,5 @@ To translate the display text:
 5. Change the statement portion to the desired translation and save the file.
 6. Plugs the USB back into the GroBot and boot the machine up. The text should now be fully translated.
 
-## Hardware Limitations
-The LCD screen currently used with v1.2 cannot display certain characters. To fix this, custom ones are imported to resemble characters in other languages. See the section on [Accented Characters](https://github.com/Ulnooweg/GroBot/wiki/Accented-Characters) for more information on supported characters, and support on changing characters to suit your needs.
-
-Any word/statement listed in the `dictionary` cannot exceed 16 characters (including spaces) due to the size limitation of the 16x2 LCD screen. We ask that any statements imported stay within this limit.
-
-
+## Further information
+As of GroBot software v1.2, the  LCD screen are pre-programmed with 8 special characters `é,à,è,ê,ô,û,â` for French and `ɨ` for Mi'kmaq. More detailed information, including changing the pre-programmed characters to others as required, are located in [Accented Characters](https://github.com/Ulnooweg/GroBot/wiki/Accented-Characters).
