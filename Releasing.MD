@@ -39,9 +39,12 @@ This file list steps to make a proper release specific to this project.
      CONTENT
      </details>
      ```
-   * In the `Note:` section, it should contain:
-     - `Please consult [setup file](https://github.com/Ulnooweg/GroBot/wiki/Setup) for instructions on software installations.`
-     - `The software file "Release.zip" can be verified by the SHA-512 checksum: ...CHECKSUM...`
+   * In the `Note:` section, it should be written with the guidance information, and any other notes as appropriate:
+     ```
+     Note:
+     - Please consult [setup file section on software updates](https://github.com/Ulnooweg/GroBot/wiki/Setup#updating-grobot-software-andor-firmware) for instructions on software updates.
+     - The software file "Release.zip" can be verified by the SHA-512 checksum: ~checksum~
+     ```
 8. Add the zip file `Release.zip` as a binary to the release.
 9. Set target to main and the tag to be `vx.y.z` where vx.y.z represent the release version.
 10. Now release.
