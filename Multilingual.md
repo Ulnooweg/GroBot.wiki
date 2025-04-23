@@ -14,7 +14,7 @@ A number of premade dictionary files are made available under `Software`→`tran
 To use the premade file, simply:
 1. Download the files you wish to use from the `translations` folder and rename it `dictionary` with no file extension.
 2. Power down, remove the USB from the GroBot, and insert it into a computer.
-3. In the `code` directory in the GroBot, delete the existing `dictionary file`.
+3. In the `code` directory in the GroBot, delete the existing `dictionary` file.
 4. Copy the downloaded `dictionary` file into the `code` folder on the USB.
 5. Plug the USB into the GroBot and turns it on. It is now translated.
 
