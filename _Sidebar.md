@@ -8,6 +8,9 @@
 [Known Issues](https://github.com/Ulnooweg/GroBot/wiki/Known_issues)<br/>
 [Setup](https://github.com/Ulnooweg/GroBot/wiki/Setup)<br/>
 
+### Guides
+[Tutorial videos](https://github.com/Ulnooweg/GroBot/wiki/Tutorial_videos)
+
 ### Troubleshooting
 [FAQ](https://github.com/Ulnooweg/GroBot/wiki/FAQ)<br/>
 [Troubleshooting](https://github.com/Ulnooweg/GroBot/wiki/Troubleshooting)<br/>
