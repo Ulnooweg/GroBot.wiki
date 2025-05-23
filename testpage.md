@@ -1,0 +1,1 @@
+[![Watch the video](https://github.com/Ulnooweg/GroBot/blob/main-videouploads/00_repo_resource/images/grobot_pdf_download_raw.png)](https://github.com/Ulnooweg/GroBot/raw/refs/heads/main-videouploads/00_repo_resource/videos/GroBot%20Tutorial%20-%20Changing%20The%20Growlight%20Brightness%20On%20The%20GroBot.mp4)
