@@ -6,6 +6,7 @@ This page lists all the tutorial video serving as instructions or guides to vari
 > Please fully watch the video and read all warnings, both predent on this page and in the video, before proceeding.
 
 ## Table of Contents
+[Changing The Growlight Brightness On The Grobot ](#changing-the-growlight-brightness-on-the-grobot)
 
 ## Videos
 ### Changing The Growlight Brightness On The Grobot 
