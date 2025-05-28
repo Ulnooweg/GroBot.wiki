@@ -8,7 +8,7 @@ This file list steps to make a proper release specific to this project.
    - All `#Version: x.y` in software version csv file (softver in code folder) , including associated `version,x.y`
 3. Following proper procedures as outlined in the [contributing document](https://github.com/Ulnooweg/GroBot/blob/main/Docs/CONTRIBUTING.md), merge all code for that release into main.
 4. Zip the folder `code` under the `Software` folder into a zip file called `Release.zip`.
-   - Also zip up both the folder `code` and `translations` and `userdata` into a zip file called `Ulnooweg-Autoinstall.usz`.
+   - Also zip up both the folder `code` and `userdata` into a zip file called `Ulnooweg-Autoinstall.usz`.
 5. Using the appropriate tool, get the file hash in SHA-512 format for `Release.zip` file.
    - For Windows, use powershell with the command:
      > Get-FileHash "\<PATH\>" -Algorithm SHA512 | Format-List
