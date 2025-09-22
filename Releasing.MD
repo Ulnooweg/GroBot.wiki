@@ -45,7 +45,8 @@ This file list steps to make a proper release specific to this project.
      Note:
      - Please consult [setup file section on software updates](https://github.com/Ulnooweg/GroBot/wiki/Setup#updating-grobot-software-andor-firmware) for instructions on software updates.
      - The software file "Release.zip" can be verified by the SHA-512 checksum: ~checksum~
+     - The software file "Ulnooweg-Autoinstall.usz" can be verified by the SHA-512 checksum: ~checksum~
      ```
-8. Add the zip file `Release.zip` as a binary to the release.
+8. Add the zip file `Release.zip` and `Ulnooweg-Autoinstall.usz` as a binary to the release.
 9. Set target to main and the tag to be `vx.y.z` where vx.y.z represent the release version.
 10. Now release.

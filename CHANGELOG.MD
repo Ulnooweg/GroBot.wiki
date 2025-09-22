@@ -23,7 +23,7 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 
 ## Programs Changelogs
 ### V2.0
-> [!IMPORTANT]
+> [!WARNING]
 > Version 2.0 update is a major change and is incompatible with prior hardware as it requires new hardware not included in prior version all the way until V1.2.
 
 Major change from physical keyed LCD to touchscreen, including hardware changes:
