@@ -5,6 +5,8 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 
 ## Table of Contents
 ### Programs Changelogs
+[V2.0](#v20)
+
 [V1.2](#v12)
 
 [V1.1](#v11)
@@ -20,6 +22,18 @@ Note: The (#XX) represent github issues related to the problem. For example (#13
 
 
 ## Programs Changelogs
+### V2.0
+> [!IMPORTANT]
+> Version 2.0 update is a major change and is incompatible with prior hardware as it requires new hardware not included in prior version all the way until V1.2.
+
+Major change from physical keyed LCD to touchscreen, including hardware changes:
+- Implementation of LCD screen and associated feature using Qt for Python.
+- Implementation of translation using manual replacement method.
+- General bugfixes and code cleanup.
+- Implement water level sensing using current measurement.
+- Implement live data charting.
+- Other general bug fixes and improvements.
+
 ### V1.2
 General GroBot stability improvements to enhance the user's experience.
 
