@@ -39,6 +39,18 @@ If the USB drive is become corrupted, please:
 ## Growth Enclosure Not Working
 For specific troubleshooting steps, refer to [USING YOUR GROBOT](https://github.com/Ulnooweg/GroBot/blob/main/User_Manual/USING%20YOUR%20GROBOT.pdf) section 4.0, troubleshooting.
 
+## Verbose logging
+In some case, it is desirable that the details of events logged into the logfile are increased to aid in troubleshooting. There are 3 levels of verbosity available:
+1. Verbosity 0 - This is the default verbosity and will only produce standardized error message in the log file.
+2. Verbosity 1 - This represents increased verbosity and will log both the GroBot error and all its actions and decisions in the logfile as standard message.
+3. Verbosity 2 - This represents maximum verbosity and will allow Python traceback, alongside the standard message, to also be recorded in the logfile.
+
+To change verbosity:
+1. Poweroff the GroBot and unplug the USB drive. Plug the USB drive into a computer.
+2. In the USB drive, navigates to the file `mainflags` in the folder `code`.
+3. Under the text `DebugState,0` change the number `0` to either `1` or `2` as desired, corresponding to the desired verbosity level.
+4. Save the file, unplug the USB drive, plugs it back into the GroBot, and start the GroBot. Logging should now be verbose to the level specified.
+
 ## Bug Report-Support
 If you still encountered an unresolved problem after following the troubleshooting instructions for the GroBot, please either:
 
