@@ -9,6 +9,8 @@
 
 [Growth Enclosure Not Working](#growth-enclosure-not-working)
 
+[Verbose Logging](#verbose-logging)
+
 [Bug report](#bug-report-support)
 
 ## Accessing the system log
